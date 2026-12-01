@@ -1,0 +1,15 @@
+
+* UJT Relaxation Oscillator
+
+.include 2N2646.lib
+
+VCC VBB 0 DC 12
+R1 VBB E 10k
+C1 E 0 0.1u
+RB1 B1 0 100
+
+XUJT E B1 VBB X2N2646
+
+.tran 0 100m 0 10u
+
+.end
